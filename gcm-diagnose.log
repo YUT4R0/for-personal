@@ -1,0 +1,204 @@
+﻿Diagnose log at 2025-09-02T22:32:41Z
+
+AppPath: /usr/bin/git-credential-manager
+InstallDir: /usr/lib/share/git-credential-manager/
+Version: 2.6.1+cfde1f3f2d4294d4e690a9b80ed9502692c96860
+
+------------
+Diagnostic: Environment
+Skipped: False
+Success: True
+Exception: None
+Log:
+OSType: Linux
+OSVersion: CachyOS
+Reading environment variables... OK
+ Variables:
+XDG_DATA_DIRS=/home/deus/.local/share/flatpak/exports/share:/var/lib/flatpak/exports/share:/usr/local/share:/usr/share
+HYPRLAND_INSTANCE_SIGNATURE=4e242d086e20b32951fdc0ebcbfb4d41b5be8dcc_1756850762_1950128281
+INVOCATION_ID=76caed78106a4002b6797cbe4a4d2b90
+XDG_CACHE_HOME=/home/deus/.cache
+LC_MONETARY=pt_BR.UTF-8
+COLORTERM=truecolor
+SDL_VIDEODRIVER=wayland
+KITTY_INSTALLATION_DIR=/usr/lib/kitty
+XDG_SEAT_PATH=/org/freedesktop/DisplayManager/Seat0
+SHLVL=2
+PWD=/home/deus/Documents/for-personal
+LC_NUMERIC=pt_BR.UTF-8
+MEMORY_PRESSURE_WRITE=c29tZSAyMDAwMDAgMjAwMDAwMAA=
+NOTIFY_SOCKET=/run/user/1000/systemd/notify
+XDG_CONFIG_DIRS=/etc/xdg
+LC_MEASUREMENT=pt_BR.UTF-8
+XDG_SESSION_ID=2
+DISPLAY=:1
+CLUTTER_BACKEND=wayland
+QT_QPA_PLATFORM=wayland;xcb
+POWERLINE_COMMAND=oh-my-posh
+_JAVA_AWT_WM_NONREPARENTING=1
+JOURNAL_STREAM=9:19967
+HOME=/home/deus
+TERMINFO=/usr/lib/kitty/terminfo
+XDG_SESSION_DESKTOP=Hyprland
+ELECTRON_OZONE_PLATFORM_HINT=wayland
+XDG_CURRENT_DESKTOP=Hyprland
+__EGL_VENDOR_LIBRARY_FILENAMES=/usr/share/glvnd/egl_vendor.d/50_mesa.json
+XDG_BACKEND=wayland
+XDG_VTNR=1
+XDG_SESSION_TYPE=wayland
+XDG_STATE_HOME=/home/deus/.local/state
+XDG_MENU_PREFIX=hyprland-
+BROWSER=firefox
+POSH_SHELL=fish
+LC_ADDRESS=pt_BR.UTF-8
+CONDA_PROMPT_MODIFIER=false
+LOGNAME=deus
+DBUS_SESSION_BUS_ADDRESS=unix:path=/run/user/1000/bus
+UWSM_FINALIZE_VARNAMES=HYPRLAND_INSTANCE_SIGNATURE HYPRLAND_CMD HYPRCURSOR_THEME HYPRCURSOR_SIZE XCURSOR_SIZE XCURSOR_THEME
+SHELL=/bin/fish
+POSH_SHELL_VERSION=4.0.2
+POSH_THEME=/home/deus/.config/ohmyposh/zen.toml
+USER=deus
+LC_PAPER=pt_BR.UTF-8
+UWSM_WAIT_VARNAMES=HYPRLAND_INSTANCE_SIGNATURE
+DESKTOP_SESSION=hyprland-uwsm
+XCURSOR_SIZE=24
+HYPRLAND_CMD=Hyprland
+XDG_SESSION_PATH=/org/freedesktop/DisplayManager/Session1
+KITTY_PUBLIC_KEY=1:EY4%1JK_4pYifNK7iEoE-;TC2+**0#MCrb^C_uka
+MAIL=/var/spool/mail/deus
+SYSTEMD_EXEC_PID=1732
+GSK_RENDERER=ngl
+KITTY_PID=22634
+DEBUGINFOD_URLS=https://debuginfod.archlinux.org https://debuginfod.cachyos.org 
+PATH=/usr/lib/ccache/bin/ ~/.cargo/bin/:~/.local/bin/:/usr/local/sbin:/usr/local/bin:/usr/bin:/home/deus/.local/share/flatpak/exports/bin:/var/lib/flatpak/exports/bin:/usr/lib/jvm/default/bin:/usr/bin/site_perl:/usr/bin/vendor_perl:/usr/bin/core_perl
+TERM=xterm-kitty
+VIRTUAL_ENV_DISABLE_PROMPT=1
+OZONE_PLATFORM=wayland
+EDITOR=nvim
+XDG_CONFIG_HOME=/home/deus/.config
+GIT_TRACE2_PARENT_SID=732f7799-15c8-462d-8ddd-a606916b19b6
+LC_TIME=pt_BR.UTF-8
+HL_INITIAL_WORKSPACE_TOKEN=6a8c5e86-293d-47e3-b946-f6cc65307fbb
+QT_QPA_PLATFORMTHEME=qt5ct
+XDG_RUNTIME_DIR=/run/user/1000
+QT_AUTO_SCREEN_SCALE_FACTOR=1
+LC_NAME=pt_BR.UTF-8
+XDG_SEAT=seat0
+XDG_DATA_HOME=/home/deus/.local/share
+MANAGERPID=1183
+MOZ_ENABLE_WAYLAND=1
+LANG=en_US.UTF-8
+LC_TELEPHONE=pt_BR.UTF-8
+KITTY_WINDOW_ID=1
+QT_WAYLAND_DISABLE_WINDOWDECORATION=1
+GDK_BACKEND=wayland,x11,*
+MEMORY_PRESSURE_WATCH=/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/session.slice/wayland-wm@hyprland.desktop.service/memory.pressure
+POSH_SESSION_ID=f68c9f66-68e3-4023-9146-bb489fb74b13
+HYPRCURSOR_SIZE=24
+WAYLAND_DISPLAY=wayland-1
+GDK_SCALE=1
+MOTD_SHOWN=pam
+LC_IDENTIFICATION=pt_BR.UTF-8
+XDG_SESSION_CLASS=user
+
+
+------------
+Diagnostic: File system
+Skipped: False
+Success: True
+Exception: None
+Log:
+Temporary directory is '/tmp/'...
+Checking basic file I/O...
+Writing to temporary file '/tmp/14874b59915e07c20f420ef9'... OK
+Reading from temporary file '/tmp/14874b59915e07c20f420ef9'... OK
+Deleting temporary file '/tmp/14874b59915e07c20f420ef9'... OK
+Testing IFileSystem instance...
+UserHomePath: /home/deus
+UserDataDirectoryPath: /home/deus/.gcm
+GetCurrentDirectory(): /home/deus/Documents/for-personal
+
+------------
+Diagnostic: Networking
+Skipped: False
+Success: True
+Exception: None
+Log:
+Checking networking and HTTP stack...
+Creating HTTP client... OK
+IsNetworkAvailable: True
+Sending HEAD request to http://example.com...Sending HEAD request to https://example.com... OK
+ OK
+Acquiring free TCP port... OK
+Testing local HTTP loopback connections...
+Creating new HTTP listener for http://localhost:43921/... OK
+Waiting for loopback connection... OK
+Writing response... OK
+Waiting for response data... OK
+Loopback connection data OK
+
+------------
+Diagnostic: Git
+Skipped: False
+Success: True
+Exception: None
+Log:
+Getting Git version... OK
+Git version is '2.51.0'
+Locating current repository...Git repository at '/home/deus/Documents/for-personal/.git'
+ OK
+Listing all Git configuration... OK
+Git configuration:
+file:/home/deus/.gitconfig	credential.helper=manager
+file:/home/deus/.gitconfig	credential.credentialstore=secretservice
+file:.git/config	core.repositoryformatversion=0
+file:.git/config	core.filemode=true
+file:.git/config	core.bare=false
+file:.git/config	core.logallrefupdates=true
+file:.git/config	user.email=pedroyutaronakamura@gmail.com
+file:.git/config	user.name=YUT4R0
+file:.git/config	remote.origin.url=https://github.com/YUT4R0/for-personal.git
+file:.git/config	remote.origin.fetch=+refs/heads/*:refs/remotes/origin/*
+
+
+------------
+Diagnostic: Credential storage
+Skipped: False
+Success: True
+Exception: None
+Log:
+ICredentialStore instance is of type: CredentialStore
+Writing test credential... OK
+Reading test credential... OK
+Deleting test credential... OK
+
+------------
+Diagnostic: Microsoft authentication (AAD/MSA)
+Skipped: False
+Success: True
+Exception: None
+Log:
+Broker is not enabled.
+Flow type is: Auto
+Gathering MSAL token cache data... OK
+CacheDirectory: /home/deus/.local/.IdentityService
+CacheFileName: msal.cache
+CacheFilePath: /home/deus/.local/.IdentityService/msal.cache
+KeyringCollection: 
+KeyringSchemaName: 
+KeyringSecretLabel: 
+KeyringAttribute1: (,)
+KeyringAttribute2: (,)
+Creating cache helper... OK
+Verifying MSAL token cache persistence... OK
+
+------------
+Diagnostic: GitHub API
+Skipped: False
+Success: True
+Exception: None
+Log:
+Using 'https://github.com/' as API target.
+Querying '/meta' endpoint... OK
+
